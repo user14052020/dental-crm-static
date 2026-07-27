@@ -1,0 +1,26 @@
+{
+  "id": "c90286ff-8d07-40a9-bf5b-1b835fef41c2",
+  "created_at": "2026-04-10T17:08:05.564149Z",
+  "updated_at": "2026-04-10T17:08:05.564150Z",
+  "code": "ZR_CROWN",
+  "name": "Циркониевая коронка",
+  "category": "Ортопедия",
+  "description": "Стандартная циркониевая коронка с облицовкой",
+  "base_price": "16756.76",
+  "default_duration_hours": "3.50",
+  "is_active": true,
+  "sort_order": 10,
+  "default_operations": [
+    {
+      "id": "a6c7f55c-7c15-4f24-abc7-75b0df536d8d",
+      "created_at": "2026-04-10T17:08:05.567396Z",
+      "updated_at": "2026-04-10T17:08:05.567397Z",
+      "operation_id": "87e303c0-d625-4bbc-bd9a-d72304c0e29f",
+      "operation_code": "CROWN_ZR",
+      "operation_name": "Циркониевая коронка",
+      "quantity": "2.00",
+      "note": "Каркас и облицовка",
+      "sort_order": 0
+    }
+  ]
+}

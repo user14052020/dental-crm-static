@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "6d3eac0a-ebd6-4752-9f93-5bc1cbc7eb20",
+      "created_at": "2026-04-10T17:08:05.614885Z",
+      "updated_at": "2026-04-10T17:08:05.614886Z",
+      "adjustment_number": "INV-2026-0001",
+      "recorded_at": "2026-03-14T18:45:00Z",
+      "items_count": 1,
+      "changed_items_count": 1,
+      "positive_delta_total": "0.000",
+      "negative_delta_total": "0.500",
+      "total_cost_impact": "2725.00"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "page_size": 20,
+    "total_items": 1,
+    "total_pages": 1
+  }
+}

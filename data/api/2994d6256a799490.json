@@ -1,0 +1,17 @@
+{
+  "id": "c5a369fa-bf25-4c50-af16-4d5b9a2d0971",
+  "created_at": "2026-04-10T17:08:05.527082Z",
+  "updated_at": "2026-04-10T17:08:05.527084Z",
+  "display_name": "Зуботехническая лаборатория Северный Мост",
+  "currency_code": "RUB",
+  "default_deadline_time": "18:00",
+  "narad_auto_numbering_enabled": true,
+  "narad_numbering_scope": "per_client",
+  "narad_number_prefix": "DL",
+  "narad_number_digits": 4,
+  "narad_number_example": "DL-2026-0001",
+  "show_operation_sums_in_narad": true,
+  "print_requisites_in_narad": false,
+  "print_logo_in_documents": false,
+  "logo_url": null
+}

@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "created_at": "2026-04-10T17:08:05.573991Z",
+      "updated_at": "2026-04-10T17:08:05.591481Z",
+      "narad_number": "DL-2026-0001",
+      "title": "Циркониевая коронка",
+      "status": "completed",
+      "client_id": "30bad34b-253d-4410-ab35-5a82142830ff",
+      "client_name": "Клиника Улыбка",
+      "delivery_address": "620026, Екатеринбург, ул. Белинского, 86, вход со двора",
+      "delivery_contact": "Администратор Марина Алексеева",
+      "delivery_phone": "+79991230001",
+      "courier_id": null,
+      "courier_name": null,
+      "courier_phone": null,
+      "courier_vehicle": null,
+      "works_count": 1,
+      "work_numbers": [
+        "DL-2026-0001"
+      ],
+      "work_types": [
+        "Циркониевая коронка"
+      ],
+      "executor_names": [
+        "Дмитрий Иванов"
+      ],
+      "doctor_name": "Сергей Волков",
+      "patient_name": "Ирина Соколова",
+      "received_at": "2026-04-10T17:08:05.587116Z",
+      "deadline_at": "2026-04-13T17:08:05.587118Z",
+      "completed_at": "2026-04-10T17:08:05.587120Z",
+      "delivery_sent": false,
+      "delivery_sent_at": null,
+      "total_price": "15500.00"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "page_size": 20,
+    "total_items": 1,
+    "total_pages": 1
+  }
+}

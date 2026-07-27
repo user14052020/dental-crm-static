@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "75de42a6-2e2d-4e3a-8776-79944ca181ca",
+      "created_at": "2026-04-10T17:08:05.597589Z",
+      "updated_at": "2026-04-10T17:08:05.597590Z",
+      "receipt_number": "RCPT-2026-0001",
+      "received_at": "2026-03-10T09:15:00Z",
+      "supplier": "Дент Снаб",
+      "items_count": 1,
+      "total_amount": "136250.00",
+      "total_quantity": "25.000",
+      "remaining_quantity": "23.500",
+      "is_fully_consumed": false
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "page_size": 20,
+    "total_items": 1,
+    "total_pages": 1
+  }
+}

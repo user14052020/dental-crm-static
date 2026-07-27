@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "30bad34b-253d-4410-ab35-5a82142830ff",
+      "created_at": "2026-04-10T17:08:05.545836Z",
+      "updated_at": "2026-04-10T17:08:05.545837Z",
+      "name": "Клиника Улыбка",
+      "contact_person": "Анна Петрова",
+      "phone": "+79991234567",
+      "email": "anna@ulybka-clinic.ru",
+      "address": "Москва, ул. Тверская, 1",
+      "delivery_address": "620026, Екатеринбург, ул. Белинского, 86, вход со двора",
+      "delivery_contact": "Администратор Марина Алексеева",
+      "delivery_phone": "+79991230001",
+      "legal_name": "ООО «Клиника Улыбка»",
+      "legal_address": "620014, Екатеринбург, ул. Вайнера, 10",
+      "inn": "6671456789",
+      "kpp": "667101001",
+      "ogrn": "1146671000001",
+      "bank_name": "АО МедТех Банк",
+      "bik": "044525321",
+      "settlement_account": "40702810000000001025",
+      "correspondent_account": "30101810400000000321",
+      "contract_number": "13025",
+      "contract_date": "2026-02-06",
+      "signer_name": "Кравцова Л.Ю.",
+      "default_price_adjustment_percent": "-7.50",
+      "comment": "Приоритетный клиент лаборатории",
+      "is_obsolete": false,
+      "work_count": 1,
+      "order_total": "15500.00",
+      "paid_total": "5000.00",
+      "unpaid_total": "10500.00"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "page_size": 20,
+    "total_items": 1,
+    "total_pages": 1
+  }
+}

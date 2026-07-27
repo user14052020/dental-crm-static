@@ -1,0 +1,204 @@
+{
+  "summary": {
+    "total_narads": 1,
+    "open_narads": 0,
+    "overdue_narads": 0,
+    "total_revenue": "15500.00",
+    "total_paid": "5000.00",
+    "total_balance_due": "10500.00",
+    "low_stock_materials": 0,
+    "payroll_total": "9800.00",
+    "actual_material_consumption_total": "0.00"
+  },
+  "balance": [
+    {
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "client_name": "Клиника Улыбка",
+      "doctor_name": "Сергей Волков",
+      "patient_name": "Ирина Соколова",
+      "status": "completed",
+      "total_price": "15500.00",
+      "material_cost": "5450.00",
+      "labor_cost": "9800.00",
+      "additional_expenses": "650.00",
+      "outside_cost": "4200.00",
+      "total_cost": "20100.00",
+      "total_margin": "-4600.00",
+      "payroll_share_percent": "63.2258064516129032",
+      "margin_percent": "-29.6774193548387097",
+      "closed_at": "2026-04-10T17:08:05.587120Z"
+    }
+  ],
+  "work_payments": [
+    {
+      "client_id": "30bad34b-253d-4410-ab35-5a82142830ff",
+      "client_name": "Клиника Улыбка",
+      "accrued_period": "15500.00",
+      "paid_period": "5000.00",
+      "closed_balance_due": "10500.00",
+      "total_balance_due": "10500.00"
+    }
+  ],
+  "client_balances": [
+    {
+      "client_id": "30bad34b-253d-4410-ab35-5a82142830ff",
+      "client_name": "Клиника Улыбка",
+      "narads_count": 1,
+      "works_count": 1,
+      "total_price": "15500.00",
+      "amount_paid": "5000.00",
+      "balance_due": "10500.00",
+      "last_received_at": "2026-04-10T17:08:05.587116Z"
+    }
+  ],
+  "narads": [
+    {
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "title": "Циркониевая коронка",
+      "client_name": "Клиника Улыбка",
+      "doctor_name": "Сергей Волков",
+      "patient_name": "Ирина Соколова",
+      "status": "completed",
+      "works_count": 1,
+      "total_price": "15500.00",
+      "total_cost": "20100.00",
+      "total_margin": "-4600.00",
+      "amount_paid": "5000.00",
+      "balance_due": "10500.00",
+      "received_at": "2026-04-10T17:08:05.587116Z",
+      "deadline_at": "2026-04-13T17:08:05.587118Z",
+      "completed_at": "2026-04-10T17:08:05.587120Z",
+      "closed_at": "2026-04-10T17:08:05.587120Z",
+      "is_overdue": false
+    }
+  ],
+  "work_statistics": [
+    {
+      "work_type": "Циркониевая коронка",
+      "narads_count": 1,
+      "works_count": 1,
+      "quantity_total": "1.00",
+      "revenue_total": "15500.00",
+      "average_unit_price": "15500.0000000000000000"
+    }
+  ],
+  "completed_works_registry": [
+    {
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "client_name": "Клиника Улыбка",
+      "doctor_name": "Сергей Волков",
+      "patient_name": "Ирина Соколова",
+      "work_id": "be1c23dd-9167-47b6-80bb-a9443c58ec99",
+      "work_order_number": "DL-2026-0001",
+      "work_item_id": "1002f24c-5285-4161-ba9f-7dd2a7337889",
+      "work_label": "Циркониевая коронка",
+      "quantity": "1.00",
+      "unit_price": "15500.00",
+      "total_price": "15500.00",
+      "balance_due": "10500.00",
+      "planned_payment_method": null,
+      "tooth_formula": "16 (Oc, M); отсутствуют: 17",
+      "received_at": "2026-04-10T17:08:05.587116Z",
+      "closed_at": "2026-04-10T17:08:05.587120Z"
+    }
+  ],
+  "executors": [
+    {
+      "executor_id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+      "executor_name": "Дмитрий Иванов",
+      "active_works": 0,
+      "closed_works": 1,
+      "revenue_total": "15500.00",
+      "earnings_total": "9800.00",
+      "last_closed_at": "2026-04-10T17:08:05.587120Z"
+    }
+  ],
+  "payroll": [
+    {
+      "executor_id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+      "executor_name": "Дмитрий Иванов",
+      "narads_count": 1,
+      "operations_count": 1,
+      "quantity_total": "2.00",
+      "earnings_total": "9800.00",
+      "last_closed_at": "2026-04-10T17:08:05.587120Z"
+    }
+  ],
+  "payroll_operations": [
+    {
+      "executor_id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+      "executor_name": "Дмитрий Иванов",
+      "operation_code": "CROWN_ZR",
+      "operation_name": "Циркониевая коронка",
+      "narads_count": 1,
+      "operations_count": 1,
+      "quantity_total": "2.00",
+      "earnings_total": "9800.00",
+      "last_closed_at": "2026-04-10T17:08:05.587120Z"
+    }
+  ],
+  "operations_summary": [
+    {
+      "operation_code": "CROWN_ZR",
+      "operation_name": "Циркониевая коронка",
+      "executor_id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+      "executor_name": "Дмитрий Иванов",
+      "narads_count": 1,
+      "operations_count": 1,
+      "quantity_total": "2.00"
+    }
+  ],
+  "materials": [
+    {
+      "material_id": "1cd5a73c-0e54-4bd7-a110-e98cfea94c49",
+      "name": "Циркониевый диск",
+      "category": "Керамика",
+      "unit": "piece",
+      "stock": "23.500",
+      "reserved_stock": "0.000",
+      "planned_consumption": "0.000",
+      "available_stock": "23.500",
+      "min_stock": "5.000",
+      "stock_value": "128075.00000",
+      "is_low_stock": false
+    }
+  ],
+  "actual_material_consumption": [],
+  "narad_material_consumption": [
+    {
+      "movement_id": "a1d0746e-165f-452d-851b-83778639b912",
+      "movement_date": "2026-04-10T17:08:05.587120Z",
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "narad_title": "Циркониевая коронка",
+      "client_name": "Клиника Улыбка",
+      "work_id": "be1c23dd-9167-47b6-80bb-a9443c58ec99",
+      "work_order_number": "DL-2026-0001",
+      "material_id": "1cd5a73c-0e54-4bd7-a110-e98cfea94c49",
+      "material_name": "Циркониевый диск",
+      "material_category": "Керамика",
+      "unit": "piece",
+      "quantity": "1.000",
+      "unit_cost": "5450.00",
+      "total_cost": "5450.00",
+      "balance_after": "24.000",
+      "reason": "Списание под заказ DL-2026-0001"
+    }
+  ],
+  "material_consumption_summary": [
+    {
+      "source": "narad",
+      "source_label": "Расход по нарядам",
+      "material_id": "1cd5a73c-0e54-4bd7-a110-e98cfea94c49",
+      "material_name": "Циркониевый диск",
+      "material_category": "Керамика",
+      "unit": "piece",
+      "quantity": "1.000",
+      "total_cost": "5450.00"
+    }
+  ],
+  "generated_at": "2026-07-27T11:42:52.177055Z"
+}

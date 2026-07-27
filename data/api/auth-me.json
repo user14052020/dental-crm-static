@@ -1,0 +1,43 @@
+{
+  "user": {
+    "id": "dd84a7fc-1b05-4e92-af8c-f8f031180c6c",
+    "created_at": "2026-05-19T16:47:16.540110Z",
+    "updated_at": "2026-07-27T11:26:19.044072Z",
+    "full_name": "Демо пользователь",
+    "email": "demo@dentallab.app",
+    "phone": null,
+    "job_title": null,
+    "is_active": true,
+    "is_fired": false,
+    "is_demo": true,
+    "permission_codes": [
+      "dashboard.view",
+      "cost_calculation.view",
+      "reference_romt.manage",
+      "customer_doctor_directory.manage",
+      "clients.manage",
+      "contractors.manage",
+      "couriers.manage",
+      "doctors.manage",
+      "executors.manage",
+      "materials.manage",
+      "operations.manage",
+      "work_catalog.manage",
+      "narads.create",
+      "narads.edit",
+      "narads.works",
+      "narads.operations",
+      "works.manage",
+      "delivery.manage",
+      "outside_works.manage",
+      "receipts.manage",
+      "warehouse.manage",
+      "inventory.manage",
+      "payments.manage",
+      "reports.view"
+    ],
+    "executor_id": null,
+    "executor_name": null,
+    "is_technician": false
+  }
+}

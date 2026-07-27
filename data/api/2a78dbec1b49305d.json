@@ -1,0 +1,13 @@
+{
+  "id": "21085d24-a508-4c69-ae5a-59b789bece3f",
+  "created_at": "2026-04-10T17:08:05.559661Z",
+  "updated_at": "2026-04-10T17:08:05.559662Z",
+  "client_id": "30bad34b-253d-4410-ab35-5a82142830ff",
+  "client_name": "Клиника Улыбка",
+  "full_name": "Сергей Волков",
+  "phone": "+79991112233",
+  "email": "s.volkov@ulybka-clinic.ru",
+  "specialization": "Ортопед",
+  "comment": "Основной врач по ортопедическим работам",
+  "is_active": true
+}

@@ -1,0 +1,135 @@
+{
+  "id": "be1c23dd-9167-47b6-80bb-a9443c58ec99",
+  "created_at": "2026-04-10T17:08:05.578420Z",
+  "updated_at": "2026-04-10T17:08:05.592309Z",
+  "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+  "narad_number": "DL-2026-0001",
+  "order_number": "DL-2026-0001",
+  "work_type": "Циркониевая коронка",
+  "work_catalog_item_id": "c90286ff-8d07-40a9-bf5b-1b835fef41c2",
+  "status": "completed",
+  "received_at": "2026-04-10T17:08:05.587116Z",
+  "deadline_at": "2026-04-13T17:08:05.587118Z",
+  "delivery_sent": false,
+  "delivery_sent_at": null,
+  "is_closed": true,
+  "price_for_client": "15500.00",
+  "cost_price": "15900.00",
+  "margin": "-400.00",
+  "executor_id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+  "executor_name": "Дмитрий Иванов",
+  "work_catalog_item_code": "ZR_CROWN",
+  "work_catalog_item_name": "Циркониевая коронка",
+  "work_catalog_item_category": "Ортопедия",
+  "description": "Восстановление верхнего моляра",
+  "completed_at": "2026-04-10T17:08:05.587120Z",
+  "closed_at": "2026-04-10T17:08:05.587120Z",
+  "base_price_for_client": "16756.76",
+  "price_adjustment_percent": "-7.50",
+  "additional_expenses": "650.00",
+  "labor_hours": "3.50",
+  "labor_cost": "9800.00",
+  "amount_paid": "5000.00",
+  "balance_due": "10500.00",
+  "work_items": [
+    {
+      "id": "1002f24c-5285-4161-ba9f-7dd2a7337889",
+      "created_at": "2026-04-10T17:08:05.595495Z",
+      "updated_at": "2026-04-10T17:08:05.595496Z",
+      "work_catalog_item_id": "c90286ff-8d07-40a9-bf5b-1b835fef41c2",
+      "work_catalog_item_code": "ZR_CROWN",
+      "work_catalog_item_name": "Циркониевая коронка",
+      "work_catalog_item_category": "Ортопедия",
+      "work_type": "Циркониевая коронка",
+      "description": "Основная реставрация верхнего моляра",
+      "quantity": "1.00",
+      "unit_price": "15500.00",
+      "total_price": "15500.00",
+      "sort_order": 0
+    }
+  ],
+  "attachments": [],
+  "payment_allocations": [
+    {
+      "id": "280a7be3-d475-4feb-967c-d7ba0d93cdeb",
+      "created_at": "2026-04-10T17:08:05.594055Z",
+      "updated_at": "2026-04-10T17:08:05.594056Z",
+      "payment_id": "9cbf6acb-a93c-4cc0-8f7c-3d4c42ce5994",
+      "payment_number": "PAY-2026-0001",
+      "payment_date": "2026-03-12T10:30:00Z",
+      "payment_method": "bank_transfer",
+      "payment_amount": "5000.00",
+      "allocated_amount": "5000.00",
+      "payment_unallocated_total": "0.00",
+      "external_reference": "INV-2026-0312"
+    }
+  ],
+  "operations": [
+    {
+      "id": "7a764eab-0ec8-4642-beba-4a4ec1b34bd7",
+      "created_at": "2026-04-10T17:08:05.581615Z",
+      "updated_at": "2026-04-10T17:08:05.593119Z",
+      "operation_id": "87e303c0-d625-4bbc-bd9a-d72304c0e29f",
+      "operation_code": "CROWN_ZR",
+      "operation_name": "Циркониевая коронка",
+      "executor_id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+      "executor_name": "Дмитрий Иванов",
+      "executor_category_id": "580869c6-270c-4e4b-8449-2c0b2833ebd1",
+      "executor_category_name": "Керамист A",
+      "quantity": "2.00",
+      "unit_labor_cost": "4900.00",
+      "total_labor_cost": "9800.00",
+      "status": "planned",
+      "completed_at": null,
+      "sort_order": 0,
+      "manual_rate_override": false,
+      "note": "Каркас и облицовка",
+      "logs": [
+        {
+          "id": "b0e3cd81-fd3a-43db-9578-6bc1572faebc",
+          "created_at": "2026-04-10T17:08:05.621762Z",
+          "updated_at": "2026-04-10T17:08:05.621763Z",
+          "action": "seeded",
+          "actor_email": "admin@dentallab.app",
+          "details": {
+            "operation_name": "Циркониевая коронка",
+            "quantity": "2.00",
+            "unit_labor_cost": "4900.00",
+            "total_labor_cost": "9800.0000"
+          }
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "265d0334-990d-4610-8151-376db567ee79",
+      "created_at": "2026-04-10T17:08:05.580172Z",
+      "updated_at": "2026-04-10T17:08:05.614100Z",
+      "material_id": "1cd5a73c-0e54-4bd7-a110-e98cfea94c49",
+      "material_name": "Циркониевый диск",
+      "quantity": "1.000",
+      "unit_cost": "5450.00",
+      "total_cost": "5450.00",
+      "reserved_at": null,
+      "consumed_at": "2026-04-10T17:08:05.587120Z"
+    }
+  ],
+  "change_logs": [
+    {
+      "id": "560f34b9-98c8-47d3-90b5-62f8891292a5",
+      "created_at": "2026-04-10T17:08:05.622879Z",
+      "updated_at": "2026-04-10T17:08:05.622880Z",
+      "action": "seeded",
+      "actor_email": "admin@dentallab.app",
+      "details": {
+        "patient_name": "Ирина Соколова",
+        "doctor_name": "Сергей Волков",
+        "doctor_phone": "+79991112233",
+        "tooth_formula": "16 (Oc, M); отсутствуют: 17",
+        "price_adjustment_percent": "-7.50",
+        "price_for_client": "15500.00"
+      }
+    }
+  ]
+}

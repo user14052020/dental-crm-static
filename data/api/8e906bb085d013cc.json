@@ -1,0 +1,13 @@
+{
+  "id": "6d767915-bc76-45fb-b6eb-63f562bda611",
+  "created_at": "2026-04-10T17:08:05.561900Z",
+  "updated_at": "2026-04-10T17:08:05.561901Z",
+  "client_id": "30bad34b-253d-4410-ab35-5a82142830ff",
+  "client_name": "Клиника Улыбка",
+  "full_name": "Павел Климов",
+  "phone": "+79991112235",
+  "email": "p.klimov@ulybka-clinic.ru",
+  "specialization": "Имплантолог",
+  "comment": "Работы на имплантах и сложные кейсы",
+  "is_active": true
+}

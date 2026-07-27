@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "barcode_value": "DL-2026-0001",
+      "title": "Циркониевая коронка",
+      "client_name": "Клиника Улыбка",
+      "contractor_id": "9da83711-5065-4c32-8088-ea6e6c8407bc",
+      "contractor_name": "Лаборатория Партнер",
+      "patient_name": "Ирина Соколова",
+      "doctor_name": "Сергей Волков",
+      "status": "completed",
+      "works_count": 1,
+      "work_numbers": [
+        "DL-2026-0001"
+      ],
+      "work_types": [
+        "Циркониевая коронка"
+      ],
+      "outside_lab_name": "Лаборатория Партнер",
+      "outside_order_number": "EXT-2026-001",
+      "outside_cost": "4200.00",
+      "outside_sent_at": "2026-03-09T11:00:00Z",
+      "outside_due_at": "2026-03-11T18:00:00Z",
+      "outside_returned_at": "2026-03-11T16:30:00Z",
+      "outside_comment": "Передавался подрядчику на облицовку и вернулся в лабораторию.",
+      "outside_status": "returned",
+      "is_outside_overdue": false,
+      "received_at": "2026-04-10T17:08:05.587116Z",
+      "deadline_at": "2026-04-13T17:08:05.587118Z"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "page_size": 20,
+    "total_items": 1,
+    "total_pages": 1
+  }
+}

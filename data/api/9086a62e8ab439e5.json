@@ -1,0 +1,26 @@
+{
+  "active_works": 0,
+  "overdue_works": 0,
+  "revenue": "15500.00",
+  "profit": "-4600.00",
+  "material_expenses": "5450.00",
+  "top_clients": [
+    {
+      "id": "30bad34b-253d-4410-ab35-5a82142830ff",
+      "name": "Клиника Улыбка",
+      "full_name": null,
+      "work_count": 1,
+      "amount": "15500.00"
+    }
+  ],
+  "top_executors": [
+    {
+      "id": "dc4af9cc-1e59-4f43-8f8e-25a5f963472c",
+      "name": null,
+      "full_name": "Дмитрий Иванов",
+      "work_count": 1,
+      "amount": "-400.00"
+    }
+  ],
+  "generated_at": "2026-07-27T11:41:44.274733Z"
+}

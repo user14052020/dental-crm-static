@@ -1,0 +1,26 @@
+{
+  "id": "e00746fe-a99d-49cd-9a60-98f0d7e853db",
+  "created_at": "2026-04-10T17:08:05.569165Z",
+  "updated_at": "2026-04-10T17:08:05.569166Z",
+  "code": "IMPLANT_BRIDGE",
+  "name": "Мост на имплантах",
+  "category": "Имплантация",
+  "description": "Ортопедическая конструкция на имплантах",
+  "base_price": "38900.00",
+  "default_duration_hours": "5.50",
+  "is_active": true,
+  "sort_order": 30,
+  "default_operations": [
+    {
+      "id": "b8835997-398e-43d5-9385-f0e2b643cca7",
+      "created_at": "2026-04-10T17:08:05.571430Z",
+      "updated_at": "2026-04-10T17:08:05.571431Z",
+      "operation_id": "87e303c0-d625-4bbc-bd9a-d72304c0e29f",
+      "operation_code": "CROWN_ZR",
+      "operation_name": "Циркониевая коронка",
+      "quantity": "3.00",
+      "note": "Каркас, примерка и финиш",
+      "sort_order": 0
+    }
+  ]
+}

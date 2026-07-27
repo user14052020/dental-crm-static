@@ -1,0 +1,65 @@
+{
+  "id": "75de42a6-2e2d-4e3a-8776-79944ca181ca",
+  "created_at": "2026-04-10T17:08:05.597589Z",
+  "updated_at": "2026-04-10T17:08:05.597590Z",
+  "receipt_number": "RCPT-2026-0001",
+  "received_at": "2026-03-10T09:15:00Z",
+  "supplier": "Дент Снаб",
+  "items_count": 1,
+  "total_amount": "136250.00",
+  "total_quantity": "25.000",
+  "remaining_quantity": "23.500",
+  "is_fully_consumed": false,
+  "comment": "Демонстрационный приход материалов на склад",
+  "items": [
+    {
+      "id": "da3abc6e-7a6b-4bb8-8ac0-d6eefb1e6f42",
+      "created_at": "2026-04-10T17:08:05.598504Z",
+      "updated_at": "2026-04-10T17:08:05.620761Z",
+      "material_id": "1cd5a73c-0e54-4bd7-a110-e98cfea94c49",
+      "material_name": "Циркониевый диск",
+      "quantity": "25.000",
+      "remaining_quantity": "23.500",
+      "consumed_quantity": "1.500",
+      "unit_price": "5450.00",
+      "total_price": "136250.00",
+      "sort_order": 0,
+      "allocations": [
+        {
+          "id": "005733b2-ebef-4fc0-82ce-f90445b968ee",
+          "created_at": "2026-04-10T17:08:05.612049Z",
+          "updated_at": "2026-04-10T17:08:05.612050Z",
+          "movement_id": "a1d0746e-165f-452d-851b-83778639b912",
+          "movement_type": "consume",
+          "quantity_delta": "-1.000",
+          "unit_cost": "5450.00",
+          "total_cost": "5450.00",
+          "movement_comment": "Списание под заказ DL-2026-0001",
+          "work_id": "be1c23dd-9167-47b6-80bb-a9443c58ec99",
+          "work_order_number": "DL-2026-0001",
+          "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+          "narad_number": "DL-2026-0001",
+          "inventory_adjustment_id": null,
+          "inventory_adjustment_number": null
+        },
+        {
+          "id": "3ef43e54-f803-4ba2-a0e2-6315f8e041db",
+          "created_at": "2026-04-10T17:08:05.621086Z",
+          "updated_at": "2026-04-10T17:08:05.621087Z",
+          "movement_id": "bf82f2b8-5524-4509-ab34-23715ea7f8be",
+          "movement_type": "inventory",
+          "quantity_delta": "-0.500",
+          "unit_cost": "5450.00",
+          "total_cost": "2725.00",
+          "movement_comment": "Недостача после контрольного пересчета",
+          "work_id": null,
+          "work_order_number": null,
+          "narad_id": null,
+          "narad_number": null,
+          "inventory_adjustment_id": "6d3eac0a-ebd6-4752-9f93-5bc1cbc7eb20",
+          "inventory_adjustment_number": "INV-2026-0001"
+        }
+      ]
+    }
+  ]
+}

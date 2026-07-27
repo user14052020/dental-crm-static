@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "87e303c0-d625-4bbc-bd9a-d72304c0e29f",
+      "created_at": "2026-04-10T17:08:05.549939Z",
+      "updated_at": "2026-04-10T17:08:05.549940Z",
+      "code": "CROWN_ZR",
+      "name": "Циркониевая коронка",
+      "operation_group_id": "85b6461a-a378-43de-8aa5-1451f59df025",
+      "operation_group": "Ортопедия",
+      "description": "Каркас и облицовка циркониевой коронки",
+      "default_quantity": "1.00",
+      "default_duration_hours": "1.75",
+      "is_active": true,
+      "sort_order": 10,
+      "rates": [
+        {
+          "id": "e3a0e20e-47d2-4465-8a50-fd369cd50039",
+          "created_at": "2026-04-10T17:08:05.550981Z",
+          "updated_at": "2026-04-10T17:08:05.550982Z",
+          "executor_category_id": "580869c6-270c-4e4b-8449-2c0b2833ebd1",
+          "executor_category_code": "ceramist_a",
+          "executor_category_name": "Керамист A",
+          "labor_rate": "4900.00"
+        }
+      ],
+      "material_norms": [
+        {
+          "id": "b10184d9-a115-4b21-b504-8968c765adfa",
+          "created_at": "2026-04-10T17:08:05.552105Z",
+          "updated_at": "2026-04-10T17:08:05.552106Z",
+          "material_id": "1cd5a73c-0e54-4bd7-a110-e98cfea94c49",
+          "material_name": "Циркониевый диск",
+          "material_unit": "piece",
+          "quantity": "0.500",
+          "sort_order": 0,
+          "note": "Норма материала на одну операцию"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "page_size": 20,
+    "total_items": 1,
+    "total_pages": 1
+  }
+}

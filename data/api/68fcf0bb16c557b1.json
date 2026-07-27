@@ -1,0 +1,51 @@
+{
+  "id": "9cbf6acb-a93c-4cc0-8f7c-3d4c42ce5994",
+  "created_at": "2026-04-10T17:08:05.584786Z",
+  "updated_at": "2026-04-10T17:08:05.584787Z",
+  "payment_number": "PAY-2026-0001",
+  "client_id": "30bad34b-253d-4410-ab35-5a82142830ff",
+  "client_name": "Клиника Улыбка",
+  "payment_date": "2026-03-12T10:30:00Z",
+  "method": "bank_transfer",
+  "amount": "5000.00",
+  "allocated_total": "5000.00",
+  "unallocated_total": "0.00",
+  "allocation_count": 1,
+  "external_reference": "INV-2026-0312",
+  "comment": "Демонстрационная частичная оплата по заказу",
+  "allocations": [
+    {
+      "id": "280a7be3-d475-4feb-967c-d7ba0d93cdeb",
+      "created_at": "2026-04-10T17:08:05.594055Z",
+      "updated_at": "2026-04-10T17:08:05.594056Z",
+      "work_id": "be1c23dd-9167-47b6-80bb-a9443c58ec99",
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "narad_title": "Циркониевая коронка",
+      "work_order_number": "DL-2026-0001",
+      "work_type": "Циркониевая коронка",
+      "work_status": "completed",
+      "received_at": "2026-04-10T17:08:05.587116Z",
+      "deadline_at": "2026-04-13T17:08:05.587118Z",
+      "work_total": "15500.00",
+      "work_amount_paid": "5000.00",
+      "work_balance_due": "10500.00",
+      "amount": "5000.00"
+    }
+  ],
+  "narad_allocations": [
+    {
+      "narad_id": "a2ddb0ea-6154-4461-9330-1edbe98712ca",
+      "narad_number": "DL-2026-0001",
+      "narad_title": "Циркониевая коронка",
+      "narad_status": "completed",
+      "received_at": "2026-04-10T17:08:05.587116Z",
+      "deadline_at": "2026-04-13T17:08:05.587118Z",
+      "works_count": 1,
+      "total_price": "15500.00",
+      "amount_paid": "5000.00",
+      "balance_due": "10500.00",
+      "amount": "5000.00"
+    }
+  ]
+}
